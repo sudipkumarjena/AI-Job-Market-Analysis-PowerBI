@@ -23,7 +23,10 @@ The AI industry is growing rapidly, but companies are facing challenges due to a
 - Data Visualization
 
 ## 📸 Dashboard Preview
-(Add screenshots here)
+
+<img width="1271" height="736" alt="AI_Dashboard_Preview_1" src="https://github.com/user-attachments/assets/16de9edb-a88b-48bd-bc5c-7abf567a1774" /><img width="1223" height="705" alt="AI_Dashboard_Preview_2" src="https://github.com/user-attachments/assets/8cd18d18-2426-405e-a0b1-20c449cd1604" />
+<img width="1234" height="700" alt="AI_Dashboard_Preview_3" src="https://github.com/user-attachments/assets/1e421397-683e-45d3-9f9c-a739617e794d" />
+
 
 ## 🚀 Conclusion
 AI is not just growing — it is creating a global talent gap. Companies that invest in talent development will lead the future.
